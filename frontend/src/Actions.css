@@ -1,0 +1,7 @@
+.actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.actions button { min-width: 130px; }
+.danger { background: #b3261e; color: #fff; border: 0; padding: 11px 20px; border-radius: 8px; font-size: 1rem; font-weight: 600; cursor: pointer; }
+.danger:hover:not(:disabled) { background: #8c1d18; }
+.actions button:disabled { opacity: 0.5; cursor: not-allowed; }
+.muted { color: var(--muted); margin: 4px 0 0; }
+.notice-list { margin: 8px 0 0 18px; padding: 0; }

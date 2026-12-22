@@ -1,0 +1,302 @@
+geo,year,flag,value,flag_meaning,is_aggregate
+European Union - 27 countries (from 2020),2014,,37.61,,True
+European Union - 27 countries (from 2020),2015,,48.71,,True
+European Union - 27 countries (from 2020),2016,,46.83,,True
+European Union - 27 countries (from 2020),2017,,55.76,,True
+European Union - 27 countries (from 2020),2018,,56.31,,True
+European Union - 27 countries (from 2020),2019,,57.17,,True
+European Union - 27 countries (from 2020),2020,e,62.77,estimated,True
+European Union - 28 countries (2013-2020),2014,,41.69,,True
+European Union - 28 countries (2013-2020),2015,,49.76,,True
+European Union - 28 countries (2013-2020),2016,,49.78,,True
+European Union - 28 countries (2013-2020),2017,,57.62,,True
+European Union - 28 countries (2013-2020),2018,,57.78,,True
+European Union - 28 countries (2013-2020),2019,,61.17,,True
+European Union - 28 countries (2013-2020),2020,,,,True
+European Union - 27 countries (2007-2013),2014,,41.6,,True
+European Union - 27 countries (2007-2013),2015,,49.72,,True
+European Union - 27 countries (2007-2013),2016,,49.63,,True
+European Union - 27 countries (2007-2013),2017,,57.62,,True
+European Union - 27 countries (2007-2013),2018,,57.73,,True
+European Union - 27 countries (2007-2013),2019,,,,True
+European Union - 27 countries (2007-2013),2020,,,,True
+European Union - 15 countries (1995-2004),2014,,58.28,,True
+European Union - 15 countries (1995-2004),2015,,56.35,,True
+European Union - 15 countries (1995-2004),2016,,61.05,,True
+European Union - 15 countries (1995-2004),2017,,66.38,,True
+European Union - 15 countries (1995-2004),2018,,66.73,,True
+European Union - 15 countries (1995-2004),2019,,,,True
+European Union - 15 countries (1995-2004),2020,,,,True
+"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)",2014,,53.44,,True
+"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)",2015,,55.13,,True
+"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)",2016,,56.64,,True
+"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)",2017,,63.63,,True
+"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)",2018,,66.16,,True
+"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)",2019,,68.12,,True
+"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)",2020,e,70.18,estimated,True
+Belgium,2014,,73.65,,False
+Belgium,2015,,62.58,,False
+Belgium,2016,,74.91,,False
+Belgium,2017,,65.84,,False
+Belgium,2018,,73.28,,False
+Belgium,2019,,69.35,,False
+Belgium,2020,,81.53,,False
+Bulgaria,2014,,62.64,,False
+Bulgaria,2015,,70.63,,False
+Bulgaria,2016,,64.98,,False
+Bulgaria,2017,,80.04,,False
+Bulgaria,2018,,78.3,,False
+Bulgaria,2019,,62.49,,False
+Bulgaria,2020,,81.57,,False
+Czechia,2014,,67.44,,False
+Czechia,2015,,28.47,,False
+Czechia,2016,,61.07,,False
+Czechia,2017,,77.23,,False
+Czechia,2018,u,76.57,low reliability,False
+Czechia,2019,,76.16,,False
+Czechia,2020,,74.01,,False
+Denmark,2014,,70.97,,False
+Denmark,2015,,57.51,,False
+Denmark,2016,,,,False
+Denmark,2017,,72.26,,False
+Denmark,2018,,75.53,,False
+Denmark,2019,,78.91,,False
+Denmark,2020,,81.69,,False
+Germany,2014,,44.76,,False
+Germany,2015,,48.94,,False
+Germany,2016,,48.26,,False
+Germany,2017,,56.79,,False
+Germany,2018,,61.74,,False
+Germany,2019,,61.99,,False
+Germany,2020,,66.77,,False
+Estonia,2014,b,73.47,break in time series,False
+Estonia,2015,,69.41,,False
+Estonia,2016,,71.33,,False
+Estonia,2017,,64.51,,False
+Estonia,2018,,84.73,,False
+Estonia,2019,,87.47,,False
+Estonia,2020,,75.6,,False
+Ireland,2014,u,,low reliability,False
+Ireland,2015,u,,low reliability,False
+Ireland,2016,u,,low reliability,False
+Ireland,2017,u,,low reliability,False
+Ireland,2018,u,,low reliability,False
+Ireland,2019,,,,False
+Ireland,2020,,,,False
+Greece,2014,u,49.91,low reliability,False
+Greece,2015,u,75.53,low reliability,False
+Greece,2016,u,60.08,low reliability,False
+Greece,2017,u,67.05,low reliability,False
+Greece,2018,u,85.22,low reliability,False
+Greece,2019,u,85.47,low reliability,False
+Greece,2020,u,88.0,low reliability,False
+Spain,2014,,67.27,,False
+Spain,2015,,61.34,,False
+Spain,2016,,66.3,,False
+Spain,2017,,70.63,,False
+Spain,2018,,71.69,,False
+Spain,2019,,74.69,,False
+Spain,2020,,77.45,,False
+France,2014,,51.19,,False
+France,2015,,55.12,,False
+France,2016,,41.69,,False
+France,2017,,63.37,,False
+France,2018,,65.42,,False
+France,2019,,64.46,,False
+France,2020,,,,False
+Croatia,2014,u,71.16,low reliability,False
+Croatia,2015,u,57.77,low reliability,False
+Croatia,2016,u,77.28,low reliability,False
+Croatia,2017,u,55.04,low reliability,False
+Croatia,2018,u,73.44,low reliability,False
+Croatia,2019,u,56.04,low reliability,False
+Croatia,2020,u,90.16,low reliability,False
+Italy,2014,,50.19,,False
+Italy,2015,,53.83,,False
+Italy,2016,u,,low reliability,False
+Italy,2017,u,,low reliability,False
+Italy,2018,,58.3,,False
+Italy,2019,u,,low reliability,False
+Italy,2020,u,,low reliability,False
+Cyprus,2014,u,64.96,low reliability,False
+Cyprus,2015,u,,low reliability,False
+Cyprus,2016,u,60.92,low reliability,False
+Cyprus,2017,u,86.05,low reliability,False
+Cyprus,2018,u,88.45,low reliability,False
+Cyprus,2019,,82.2,,False
+Cyprus,2020,u,90.61,low reliability,False
+Latvia,2014,,36.44,,False
+Latvia,2015,,63.73,,False
+Latvia,2016,b,60.69,break in time series,False
+Latvia,2017,,60.38,,False
+Latvia,2018,,58.03,,False
+Latvia,2019,,76.09,,False
+Latvia,2020,,69.35,,False
+Lithuania,2014,,49.85,,False
+Lithuania,2015,u,67.07,low reliability,False
+Lithuania,2016,,46.67,,False
+Lithuania,2017,u,,low reliability,False
+Lithuania,2018,,72.16,,False
+Lithuania,2019,,72.32,,False
+Lithuania,2020,u,83.25,low reliability,False
+Luxembourg,2014,u,58.24,low reliability,False
+Luxembourg,2015,u,,low reliability,False
+Luxembourg,2016,u,55.33,low reliability,False
+Luxembourg,2017,u,61.27,low reliability,False
+Luxembourg,2018,bu,72.24,,False
+Luxembourg,2019,,79.0,,False
+Luxembourg,2020,,60.72,,False
+Hungary,2014,,40.77,,False
+Hungary,2015,,65.97,,False
+Hungary,2016,,74.26,,False
+Hungary,2017,,69.4,,False
+Hungary,2018,,85.08,,False
+Hungary,2019,,69.97,,False
+Hungary,2020,,90.79,,False
+Malta,2014,u,,low reliability,False
+Malta,2015,u,,low reliability,False
+Malta,2016,u,81.73,low reliability,False
+Malta,2017,u,67.53,low reliability,False
+Malta,2018,u,,low reliability,False
+Malta,2019,u,,low reliability,False
+Malta,2020,u,90.99,low reliability,False
+Netherlands,2014,,58.91,,False
+Netherlands,2015,,58.86,,False
+Netherlands,2016,,68.44,,False
+Netherlands,2017,,73.04,,False
+Netherlands,2018,,71.34,,False
+Netherlands,2019,,76.59,,False
+Netherlands,2020,,76.2,,False
+Austria,2014,,44.07,,False
+Austria,2015,,47.0,,False
+Austria,2016,,47.96,,False
+Austria,2017,,61.28,,False
+Austria,2018,,72.57,,False
+Austria,2019,,71.58,,False
+Austria,2020,,59.07,,False
+Poland,2014,,50.37,,False
+Poland,2015,,65.74,,False
+Poland,2016,,68.13,,False
+Poland,2017,,72.59,,False
+Poland,2018,,70.03,,False
+Poland,2019,,67.33,,False
+Poland,2020,,73.65,,False
+Portugal,2014,,63.79,,False
+Portugal,2015,,60.42,,False
+Portugal,2016,,67.96,,False
+Portugal,2017,,78.59,,False
+Portugal,2018,,72.8,,False
+Portugal,2019,,81.79,,False
+Portugal,2020,,71.78,,False
+Romania,2014,,16.32,,False
+Romania,2015,,39.3,,False
+Romania,2016,,31.54,,False
+Romania,2017,,42.12,,False
+Romania,2018,,39.19,,False
+Romania,2019,,39.48,,False
+Romania,2020,,45.98,,False
+Slovenia,2014,u,40.07,low reliability,False
+Slovenia,2015,u,58.38,low reliability,False
+Slovenia,2016,u,,low reliability,False
+Slovenia,2017,u,63.77,low reliability,False
+Slovenia,2018,u,35.55,low reliability,False
+Slovenia,2019,u,68.44,low reliability,False
+Slovenia,2020,u,63.45,low reliability,False
+Slovakia,2014,,61.93,,False
+Slovakia,2015,,73.78,,False
+Slovakia,2016,u,74.23,low reliability,False
+Slovakia,2017,,68.28,,False
+Slovakia,2018,,67.7,,False
+Slovakia,2019,,76.91,,False
+Slovakia,2020,,70.66,,False
+Finland,2014,,52.14,,False
+Finland,2015,,58.32,,False
+Finland,2016,,69.5,,False
+Finland,2017,,66.88,,False
+Finland,2018,,77.3,,False
+Finland,2019,,74.6,,False
+Finland,2020,,81.17,,False
+Sweden,2014,u,77.31,low reliability,False
+Sweden,2015,u,72.19,low reliability,False
+Sweden,2016,bu,87.11,,False
+Sweden,2017,u,86.5,low reliability,False
+Sweden,2018,u,85.16,low reliability,False
+Sweden,2019,u,96.22,low reliability,False
+Sweden,2020,,91.27,,False
+Iceland,2014,u,,low reliability,False
+Iceland,2015,,,,False
+Iceland,2016,,,,False
+Iceland,2017,u,83.57,low reliability,False
+Iceland,2018,u,82.0,low reliability,False
+Iceland,2019,u,90.56,low reliability,False
+Iceland,2020,u,94.27,low reliability,False
+Norway,2014,u,66.23,low reliability,False
+Norway,2015,u,72.62,low reliability,False
+Norway,2016,u,66.32,low reliability,False
+Norway,2017,u,55.96,low reliability,False
+Norway,2018,u,80.48,low reliability,False
+Norway,2019,u,84.11,low reliability,False
+Norway,2020,u,90.71,low reliability,False
+Switzerland,2014,,56.29,,False
+Switzerland,2015,,,,False
+Switzerland,2016,,,,False
+Switzerland,2017,b,65.19,break in time series,False
+Switzerland,2018,,,,False
+Switzerland,2019,,77.32,,False
+Switzerland,2020,,,,False
+United Kingdom,2014,,68.56,,False
+United Kingdom,2015,,59.84,,False
+United Kingdom,2016,,70.63,,False
+United Kingdom,2017,,70.78,,False
+United Kingdom,2018,,65.31,,False
+United Kingdom,2019,,80.48,,False
+United Kingdom,2020,,83.59,,False
+Bosnia and Herzegovina,2014,,,,False
+Bosnia and Herzegovina,2015,,,,False
+Bosnia and Herzegovina,2016,,,,False
+Bosnia and Herzegovina,2017,,,,False
+Bosnia and Herzegovina,2018,,13.36,,False
+Bosnia and Herzegovina,2019,,57.83,,False
+Bosnia and Herzegovina,2020,,24.96,,False
+Montenegro,2014,,,,False
+Montenegro,2015,,,,False
+Montenegro,2016,,,,False
+Montenegro,2017,,,,False
+Montenegro,2018,,,,False
+Montenegro,2019,,,,False
+Montenegro,2020,,,,False
+North Macedonia,2014,u,,low reliability,False
+North Macedonia,2015,,,,False
+North Macedonia,2016,u,,low reliability,False
+North Macedonia,2017,u,,low reliability,False
+North Macedonia,2018,u,,low reliability,False
+North Macedonia,2019,u,,low reliability,False
+North Macedonia,2020,u,,low reliability,False
+Albania,2014,,,,False
+Albania,2015,,,,False
+Albania,2016,,,,False
+Albania,2017,,,,False
+Albania,2018,,36.55,,False
+Albania,2019,u,,low reliability,False
+Albania,2020,u,24.32,low reliability,False
+Serbia,2014,,,,False
+Serbia,2015,,,,False
+Serbia,2016,,,,False
+Serbia,2017,u,38.5,low reliability,False
+Serbia,2018,u,76.54,low reliability,False
+Serbia,2019,u,74.8,low reliability,False
+Serbia,2020,,37.79,,False
+Türkiye,2014,,,,False
+Türkiye,2015,,,,False
+Türkiye,2016,,50.88,,False
+Türkiye,2017,,43.03,,False
+Türkiye,2018,,59.43,,False
+Türkiye,2019,,66.41,,False
+Türkiye,2020,,59.88,,False
+Kosovo,2014,,,,False
+Kosovo,2015,,,,False
+Kosovo,2016,,,,False
+Kosovo,2017,u,26.15,low reliability,False
+Kosovo,2018,u,,low reliability,False
+Kosovo,2019,,76.67,,False
+Kosovo,2020,,49.16,,False

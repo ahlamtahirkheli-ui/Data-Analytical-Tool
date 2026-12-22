@@ -1,0 +1,62 @@
+Data extracted on 16/05/2024 11:28:12 from [ESTAT],,,,,,,,,,,,,,
+Dataset: ,Individuals - use of cloud services [isoc_cicci_use__custom_11397480],,,,,,,,,,,,,
+Last updated: ,13/03/2024 11:00,,,,,,,,,,,,,
+,,,,,,,,,,,,,,
+Time frequency,,Annual,,,,,,,,,,,,
+Unit of measure,,Percentage of individuals,,,,,,,,,,,,
+Individual type,,Individuals living in a household with Internet access but with no broadband access,,,,,,,,,,,,
+Information society indicator,,"Did not use internet storage space to save documents, pictures, music, video or other files",,,,,,,,,,,,
+,,,,,,,,,,,,,,
+TIME,2014,,2015,,2016,,2017,,2018,,2019,,2020,
+GEO (Labels),,,,,,,,,,,,,,
+European Union - 27 countries (from 2020),60.7,,64.63,,64.39,,65.15,,65.77,,67.86,,67.7,e
+European Union - 28 countries (2013-2020),60.97,,63.71,,64.57,,65.14,,65.58,,67.85,,:,
+European Union - 27 countries (2007-2013),60.99,,63.88,,64.65,,65.3,,65.68,,:,,:,
+European Union - 15 countries (1995-2004),59.57,,65.98,,66.58,,66.85,,66.39,,:,,:,
+"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)",59.6,,68.77,,67.28,,67.76,,66.77,,69.39,,69.72,e
+Belgium,73.52,,67.25,,58.71,,49.85,,68.8,,60.64,,:,
+Bulgaria,:,u,54.9,u,52.84,,53.18,u,51.21,,:,u,53.37,u
+Czechia,78.18,,77.17,,67.78,,61.05,u,83.14,u,:,,:,
+Denmark,52.35,,65.29,,:,,47.05,,59.05,,55.24,,47.16,
+Germany,44.87,,59.89,,68.27,,59.15,,66.44,,76.38,,67.94,
+Estonia,78.75,b,37.3,u,47.02,u,60.6,u,52.25,u,:,u,51.85,u
+Ireland,47.52,,43.92,,39.58,,69.82,u,52.41,u,40.11,u,:,
+Greece,65.56,u,58.73,u,53.29,u,:,u,:,u,24.58,u,:,u
+Spain,40.97,,48.97,,30.22,,51.14,,49.08,u,69.76,u,:,u
+France,70.43,,78.4,,76.51,,74.55,,73.21,,75.07,,:,
+Croatia,:,u,9.49,u,:,u,:,u,16.01,u,:,,:,
+Italy,49.2,,53.28,,51.88,,53.45,,52.61,,54.29,,50.26,
+Cyprus,:,u,:,u,:,u,:,u,:,u,:,u,:,u
+Latvia,:,u,65.82,,46.49,b,49.57,,47.85,,51.21,,50.2,
+Lithuania,84.24,,86.25,,63.03,,:,u,65.2,u,:,u,:,u
+Luxembourg,75.58,u,:,u,:,u,:,u,:,bu,:,,:,
+Hungary,83.8,u,51.72,,65.62,u,46,u,40.05,u,:,u,32.3,u
+Malta,:,u,:,u,:,u,:,,:,,:,u,:,
+Netherlands,51.66,,62.01,,29.2,,:,u,:,u,:,u,:,
+Austria,76.86,,82.21,,:,,:,u,57.16,u,55.1,u,33.01,
+Poland,64.29,,58.36,,59.62,,65.62,,64.64,,69.52,,78.63,
+Portugal,58.01,,53.35,,63.11,,64.05,u,48.98,,50.65,,56.22,
+Romania,66.1,,40.85,,51.09,,40.89,,54.84,,58.46,,58.77,
+Slovenia,39.94,u,:,u,:,,:,,:,,:,,:,
+Slovakia,67.65,,63.94,,61.96,,71.84,,66.41,,64.46,,76.85,u
+Finland,54.81,u,:,u,:,u,56.07,u,45.84,u,55.47,u,67,u
+Sweden,56.93,u,54.4,,52.93,b,:,u,58.74,u,:,u,43.24,
+Iceland,66.43,,:,,:,,:,u,50.76,u,53.86,u,:,u
+Norway,66.85,,51.55,,:,u,58.23,u,:,u,:,u,:,u
+Switzerland,61.97,,:,,:,,62.59,b,:,,:,u,:,
+United Kingdom,63.33,,47.63,u,66.69,u,64.95,u,:,u,:,u,:,
+Bosnia and Herzegovina,:,,:,,:,,:,,:,u,:,,:,
+Montenegro,:,,:,,:,,54.52,,53.65,u,52.46,u,72.79,u
+North Macedonia,:,u,:,u,:,u,66.44,,:,u,62.66,u,:,u
+Albania,:,,:,,:,,:,,43.87,,:,,:,
+Serbia,:,,88.78,,:,,67.51,,:,u,33.28,u,:,u
+Türkiye,:,,:,,43.09,,46.9,,45.35,,28.05,,54.37,
+Kosovo*,:,,:,,:,,:,,:,,:,,:,u
+,,,,,,,,,,,,,,
+Special value,,,,,,,,,,,,,,
+:,not available,,,,,,,,,,,,,
+Available flags:,,,,,,,,,,,,,,
+bu,"break in time series, low reliability",,,,,,,,,,,,,
+b,break in time series,,,,,,,,,,,,,
+e,estimated,,,,,,,,,,,,,
+u,low reliability,,,,,,,,,,,,,
